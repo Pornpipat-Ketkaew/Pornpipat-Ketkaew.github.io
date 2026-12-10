@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pornpipat Ketkaew · Computer Engineering student</title>
+  <meta name="description" content="First-year Computer Engineering and Digital Technology student at Chulalongkorn University. Projects: a full-stack lost & found app, a Thai air-quality site and a CHIP-8 emulator.">
+  <meta property="og:title" content="Pornpipat Ketkaew">
+  <meta property="og:description" content="CEDT student at Chulalongkorn University, looking for a summer internship. Three projects, all live.">
+  <meta property="og:image" content="https://pornpipat-ketkaew.github.io/images/lost-found.jpg">
+  <meta property="og:url" content="https://pornpipat-ketkaew.github.io/">
+  <meta name="theme-color" content="#f6f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151613" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="intro wrap">
+    <p class="eyebrow">Computer Engineering &amp; Digital Technology · Chulalongkorn University</p>
+    <h1>Pornpipat Ketkaew</h1>
+    <p class="lede">I'm a first-year student who likes building things that people can actually open and use.
+      I'm looking for a <strong>summer internship</strong> in software development.</p>
+    <ul class="links">
+      <li><a href="https://github.com/Pornpipat-Ketkaew">GitHub</a></li>
+      <li><a href="mailto:6933179221@student.chula.ac.th">Email</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section id="projects" class="wrap" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <article class="project">
+        <a class="shot" href="https://cedt-lost-found.vercel.app" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source srcset="images/lost-found.webp" type="image/webp">
+            <img src="images/lost-found.jpg" width="960" height="600" alt="" loading="lazy">
+          </picture>
+        </a>
+        <div class="body">
+          <h3>CEDT Lost &amp; Found</h3>
+          <p class="stack">React · FastAPI · PostgreSQL · JWT</p>
+          <p>A web app where CEDT students and TAs post lost and found items, so found things
+            no longer get buried in group chats.</p>
+          <ul>
+            <li>Finders record a hidden detail and claimers send a private proof photo, so items go back to the real owner.</li>
+            <li>bcrypt passwords, JWT login, a staff role, and uploads re-saved to strip GPS data.</li>
+            <li>34 pytest tests on real PostgreSQL in CI. Hosted on Vercel, Render and Neon.</li>
+          </ul>
+          <p class="actions">
+            <a href="https://cedt-lost-found.vercel.app">Open the site</a>
+            <a href="https://github.com/Pornpipat-Ketkaew/cedt-lost-found">Code</a>
+          </p>
+          <p class="note">Free hosting: the first visit can take up to a minute while the server wakes up.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://pornpipat-ketkaew.github.io/Breathe-th/" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source srcset="images/breathe-th.webp" type="image/webp">
+            <img src="images/breathe-th.jpg" width="960" height="600" alt="" loading="lazy">
+          </picture>
+        </a>
+        <div class="body">
+          <h3>Breathe TH</h3>
+          <p class="stack">JavaScript · SVG · PWA · Playwright</p>
+          <p>PM2.5, a 72-hour forecast and health advice for all 77 provinces of Thailand, in Thai and English.</p>
+          <ul>
+            <li>Uses the Pollution Control Department's 2023 Thai AQI formula and finds the cleanest 2-hour window to go outside.</li>
+            <li>Interactive SVG chart and province map, keyboard friendly, works offline. No backend, about 49 KB.</li>
+            <li>27 unit tests and 26 Playwright tests, including automatic accessibility checks.</li>
+          </ul>
+          <p class="actions">
+            <a href="https://pornpipat-ketkaew.github.io/Breathe-th/">Open the site</a>
+            <a href="https://github.com/Pornpipat-Ketkaew/Breathe-th">Code</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://pornpipat-ketkaew.github.io/chip8-emulator/" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source srcset="images/chip8.webp" type="image/webp">
+            <img src="images/chip8.jpg" width="960" height="600" alt="" loading="lazy">
+          </picture>
+        </a>
+        <div class="body">
+          <h3>CHIP-8 Emulator</h3>
+          <p class="stack">C++17 · SDL2 · CMake · WebAssembly</p>
+          <p>An emulator of a 1970s virtual computer. Play old games in the browser or on Windows.</p>
+          <ul>
+            <li>34 of 35 CPU instructions, display, keypad, timers and sound; passes the community test ROMs.</li>
+            <li>The CPU core is separate from the SDL2 front end, covered by 27 GoogleTest tests.</li>
+            <li>Compiled to WebAssembly with an in-browser debugger: pause, step, registers and disassembly.</li>
+          </ul>
+          <p class="actions">
+            <a href="https://pornpipat-ketkaew.github.io/chip8-emulator/">Play in the browser</a>
+            <a href="https://github.com/Pornpipat-Ketkaew/chip8-emulator">Code</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap facts" aria-labelledby="skills-title">
+      <div>
+        <h2 id="skills-title">Skills</h2>
+        <dl>
+          <dt>Languages</dt><dd>C++17, Python, JavaScript, SQL, HTML/CSS</dd>
+          <dt>Frameworks</dt><dd>React, FastAPI, SQLAlchemy, SDL2</dd>
+          <dt>Tools</dt><dd>Git, GitHub Actions, CMake, Emscripten, GoogleTest, pytest, Playwright</dd>
+          <dt>Spoken</dt><dd>Thai (native), English (TOEIC 875, CU-TEP 91)</dd>
+        </dl>
+      </div>
+      <div>
+        <h2>Education</h2>
+        <p><strong>Chulalongkorn University</strong><br>
+          B.Eng. Computer Engineering and Digital Technology<br>
+          <span class="muted">2026 to 2030 (expected)</span></p>
+        <p><strong>POSN Physics Olympiad, Camp 1</strong><br>
+          <span class="muted">Selected in 2023 and 2024</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Get in touch: <a href="mailto:6933179221@student.chula.ac.th">6933179221@student.chula.ac.th</a></p>
+  </footer>
+</body>
+</html>
