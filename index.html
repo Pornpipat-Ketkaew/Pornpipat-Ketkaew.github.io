@@ -7,12 +7,33 @@
   <meta name="description" content="First-year Computer Engineering and Digital Technology student at Chulalongkorn University. Projects: a full-stack lost & found app, a Thai air-quality site and a CHIP-8 emulator.">
   <meta property="og:title" content="Pornpipat Ketkaew">
   <meta property="og:description" content="CEDT student at Chulalongkorn University, looking for a summer internship. Three projects, all live.">
+  <meta property="og:type" content="profile">
   <meta property="og:image" content="https://pornpipat-ketkaew.github.io/images/lost-found.jpg">
+  <meta property="og:image:width" content="960">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="CEDT Lost &amp; Found, one of Pornpipat's projects">
   <meta property="og:url" content="https://pornpipat-ketkaew.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pornpipat-ketkaew.github.io/">
   <meta name="theme-color" content="#f6f5f0" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#151613" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "dateModified": "2026-12-10",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Pornpipat Ketkaew",
+      "description": "Computer Engineering and Digital Technology student at Chulalongkorn University",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Chulalongkorn University" },
+      "url": "https://pornpipat-ketkaew.github.io/",
+      "sameAs": ["https://github.com/Pornpipat-Ketkaew"]
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#projects">Skip to projects</a>
@@ -23,6 +44,7 @@
     <p class="lede">I'm a first-year student who likes building things that people can actually open and use.
       I'm looking for a <strong>summer internship</strong> in software development.</p>
     <ul class="links">
+      <li><a href="Pornpipat_Ketkaew_Resume.pdf">Resume (PDF)</a></li>
       <li><a href="https://github.com/Pornpipat-Ketkaew">GitHub</a></li>
       <li><a href="mailto:6933179221@student.chula.ac.th">Email</a></li>
     </ul>
@@ -46,13 +68,14 @@
             no longer get buried in group chats.</p>
           <ul>
             <li>Finders record a hidden detail and claimers send a private proof photo, so items go back to the real owner.</li>
-            <li>bcrypt passwords, JWT login, a staff role, and uploads re-saved to strip GPS data.</li>
-            <li>34 pytest tests on real PostgreSQL in CI. Hosted on Vercel, Render and Neon.</li>
+            <li>bcrypt passwords, JWT login, a staff role that needs a verified email, and uploads re-saved to strip GPS data.</li>
+            <li>Email verification, login rate limiting, and 50 backend + 11 frontend tests in CI. Hosted on Vercel, Render and Neon.</li>
           </ul>
           <p class="actions">
             <a href="https://cedt-lost-found.vercel.app">Open the site</a>
             <a href="https://github.com/Pornpipat-Ketkaew/cedt-lost-found">Code</a>
           </p>
+          <p class="note">How it was built: with Claude Code as an AI pair programmer. I planned the features and data model, wrote the first parts, and deployed it.</p>
           <p class="note">Free hosting: the first visit can take up to a minute while the server wakes up.</p>
         </div>
       </article>
@@ -71,12 +94,13 @@
           <ul>
             <li>Uses the Pollution Control Department's 2023 Thai AQI formula and finds the cleanest 2-hour window to go outside.</li>
             <li>Interactive SVG chart and province map, keyboard friendly, works offline. No backend, about 49 KB.</li>
-            <li>27 unit tests and 26 Playwright tests, including automatic accessibility checks.</li>
+            <li>28 unit tests and 26 Playwright tests, including automatic accessibility checks.</li>
           </ul>
           <p class="actions">
             <a href="https://pornpipat-ketkaew.github.io/Breathe-th/">Open the site</a>
             <a href="https://github.com/Pornpipat-Ketkaew/Breathe-th">Code</a>
           </p>
+          <p class="note">How it was built: with Claude Code as an AI pair programmer, from my idea. I chose the design direction and published it.</p>
         </div>
       </article>
 
@@ -92,14 +116,15 @@
           <p class="stack">C++17 · SDL2 · CMake · WebAssembly</p>
           <p>An emulator of a 1970s virtual computer. Play old games in the browser or on Windows.</p>
           <ul>
-            <li>34 of 35 CPU instructions, display, keypad, timers and sound; passes the community test ROMs.</li>
-            <li>The CPU core is separate from the SDL2 front end, covered by 27 GoogleTest tests.</li>
+            <li>34 of 35 CPU instructions, with quirk settings for the COSMAC VIP, SUPER-CHIP and XO-CHIP; passes the community test ROMs.</li>
+            <li>The CPU core is separate from the SDL2 front end, covered by 34 GoogleTest tests and checked with sanitizers on Linux, macOS and Windows.</li>
             <li>Compiled to WebAssembly with an in-browser debugger: pause, step, registers and disassembly.</li>
           </ul>
           <p class="actions">
             <a href="https://pornpipat-ketkaew.github.io/chip8-emulator/">Play in the browser</a>
             <a href="https://github.com/Pornpipat-Ketkaew/chip8-emulator">Code</a>
           </p>
+          <p class="note">How it was built: typed by hand while learning, with Claude as a tutor. The web debugger and quirk settings were added with Claude's help.</p>
         </div>
       </article>
     </section>
@@ -110,7 +135,8 @@
         <dl>
           <dt>Languages</dt><dd>C++17, Python, JavaScript, SQL, HTML/CSS</dd>
           <dt>Frameworks</dt><dd>React, FastAPI, SQLAlchemy, SDL2</dd>
-          <dt>Tools</dt><dd>Git, GitHub Actions, CMake, Emscripten, GoogleTest, pytest, Playwright</dd>
+          <dt>Tools</dt><dd>Git, GitHub Actions, CMake, Emscripten, GoogleTest, pytest, Vitest, Playwright</dd>
+          <dt>AI tools</dt><dd>Claude Code as a pair programmer, with review and testing of its output</dd>
           <dt>Spoken</dt><dd>Thai (native), English (TOEIC 875, CU-TEP 91)</dd>
         </dl>
       </div>
