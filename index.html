@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pornpipat Ketkaew · Computer Engineering student</title>
-  <meta name="description" content="First-year Computer Engineering and Digital Technology student at Chulalongkorn University. Projects: a full-stack lost & found app, a Thai air-quality site and a CHIP-8 emulator.">
+  <meta name="description" content="First-year Computer Engineering and Digital Technology student at Chulalongkorn University. Projects: a full-stack lost &amp; found app, a C++ CHIP-8 emulator, a Thai debt payoff planner and a Thai air-quality site.">
   <meta property="og:title" content="Pornpipat Ketkaew">
-  <meta property="og:description" content="CEDT student at Chulalongkorn University, looking for a summer internship. Three projects, all live.">
+  <meta property="og:description" content="CEDT student at Chulalongkorn University, looking for a summer 2027 software engineering internship. Four projects, all live.">
   <meta property="og:type" content="profile">
   <meta property="og:image" content="https://pornpipat-ketkaew.github.io/images/lost-found.jpg">
   <meta property="og:image:width" content="960">
@@ -23,7 +23,7 @@
   {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "mainEntity": {
       "@type": "Person",
       "name": "Pornpipat Ketkaew",
@@ -41,8 +41,8 @@
   <header class="intro wrap">
     <p class="eyebrow">Computer Engineering &amp; Digital Technology · Chulalongkorn University</p>
     <h1>Pornpipat Ketkaew</h1>
-    <p class="lede">I'm a first-year student who likes building things that people can actually open and use.
-      I'm looking for a <strong>summer internship</strong> in software development.</p>
+    <p class="lede">I'm a first-year student who builds software people can open and use, and takes each project
+      all the way: plan, build, test, ship. I'm looking for a <strong>software engineering internship for summer 2027</strong>.</p>
     <ul class="links">
       <li><a href="Pornpipat_Ketkaew_Resume.pdf">Resume (PDF)</a></li>
       <li><a href="https://github.com/Pornpipat-Ketkaew">GitHub</a></li>
@@ -75,8 +75,55 @@
             <a href="https://cedt-lost-found.vercel.app">Open the site</a>
             <a href="https://github.com/Pornpipat-Ketkaew/cedt-lost-found">Code</a>
           </p>
-          <p class="note">How it was built: with Claude Code as an AI pair programmer. I planned the features and data model, wrote the first parts, and deployed it.</p>
+          <p class="note">How it was built: with Claude Code as pair programmer; I planned the features and data model, and deployed it.</p>
           <p class="note">Free hosting: the first visit can take up to a minute while the server wakes up.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://pornpipat-ketkaew.github.io/chip8-emulator/" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source srcset="images/chip8.webp" type="image/webp">
+            <img src="images/chip8.jpg" width="960" height="600" alt="" loading="lazy">
+          </picture>
+        </a>
+        <div class="body">
+          <h3>CHIP-8 Emulator</h3>
+          <p class="stack">C++17 · SDL2 · CMake · WebAssembly</p>
+          <p>An emulator of a 1970s virtual computer. Play old games in the browser or on Windows.</p>
+          <ul>
+            <li>34 of 35 CPU instructions, with quirk settings for the COSMAC VIP, SUPER-CHIP and XO-CHIP; passes the community test ROMs.</li>
+            <li>The CPU core is separate from the SDL2 front end, covered by 34 GoogleTest tests and checked with sanitizers and a 90% coverage gate on Linux, macOS and Windows.</li>
+            <li>Compiled to WebAssembly with an in-browser debugger: pause, step, registers and disassembly.</li>
+          </ul>
+          <p class="actions">
+            <a href="https://pornpipat-ketkaew.github.io/chip8-emulator/">Play in the browser</a>
+            <a href="https://github.com/Pornpipat-Ketkaew/chip8-emulator">Code</a>
+          </p>
+          <p class="note">How it was built: core typed by hand while learning, with Claude as a tutor; the debugger and quirk settings were added with Claude.</p>
+        </div>
+      </article>
+      <article class="project">
+        <a class="shot" href="https://pornpipat-ketkaew.github.io/plodnee/" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source srcset="images/plodnee.webp" type="image/webp">
+            <img src="images/plodnee.jpg" width="960" height="600" alt="" loading="lazy">
+          </picture>
+        </a>
+        <div class="body">
+          <h3>PlodNee <span class="muted" lang="th">ปลดหนี้</span></h3>
+          <p class="stack">React · TypeScript · Vite · Playwright</p>
+          <p>A free debt payoff planner for Thai borrowers, in Thai and English. It says what to pay each debt this month and when you will be debt-free.</p>
+          <ul>
+            <li>Compares highest-rate-first, smallest-first and minimum-only plans, and converts flat installment rates to the real rate.</li>
+            <li>No server and no account: data stays in the browser, and a Content Security Policy blocks every network request.</li>
+            <li>43 unit and 30 browser tests (desktop, mobile, accessibility, offline). Lighthouse 99 performance, 100 accessibility.</li>
+          </ul>
+          <p class="actions">
+            <a href="https://pornpipat-ketkaew.github.io/plodnee/">Open the site</a>
+            <a href="https://github.com/Pornpipat-Ketkaew/plodnee">Code</a>
+          </p>
+          <p class="note">How it was built: with Claude Code as pair programmer, on a problem I chose; I set the scope and published it.</p>
         </div>
       </article>
 
@@ -100,44 +147,22 @@
             <a href="https://pornpipat-ketkaew.github.io/Breathe-th/">Open the site</a>
             <a href="https://github.com/Pornpipat-Ketkaew/Breathe-th">Code</a>
           </p>
-          <p class="note">How it was built: with Claude Code as an AI pair programmer, from my idea. I chose the design direction and published it.</p>
+          <p class="note">How it was built: with Claude Code as pair programmer, from my idea; I chose the design and published it.</p>
         </div>
       </article>
 
-      <article class="project">
-        <a class="shot" href="https://pornpipat-ketkaew.github.io/chip8-emulator/" tabindex="-1" aria-hidden="true">
-          <picture>
-            <source srcset="images/chip8.webp" type="image/webp">
-            <img src="images/chip8.jpg" width="960" height="600" alt="" loading="lazy">
-          </picture>
-        </a>
-        <div class="body">
-          <h3>CHIP-8 Emulator</h3>
-          <p class="stack">C++17 · SDL2 · CMake · WebAssembly</p>
-          <p>An emulator of a 1970s virtual computer. Play old games in the browser or on Windows.</p>
-          <ul>
-            <li>34 of 35 CPU instructions, with quirk settings for the COSMAC VIP, SUPER-CHIP and XO-CHIP; passes the community test ROMs.</li>
-            <li>The CPU core is separate from the SDL2 front end, covered by 34 GoogleTest tests and checked with sanitizers on Linux, macOS and Windows.</li>
-            <li>Compiled to WebAssembly with an in-browser debugger: pause, step, registers and disassembly.</li>
-          </ul>
-          <p class="actions">
-            <a href="https://pornpipat-ketkaew.github.io/chip8-emulator/">Play in the browser</a>
-            <a href="https://github.com/Pornpipat-Ketkaew/chip8-emulator">Code</a>
-          </p>
-          <p class="note">How it was built: typed by hand while learning, with Claude as a tutor. The web debugger and quirk settings were added with Claude's help.</p>
-        </div>
-      </article>
     </section>
 
     <section class="wrap facts" aria-labelledby="skills-title">
       <div>
         <h2 id="skills-title">Skills</h2>
         <dl>
-          <dt>Languages</dt><dd>C++17, Python, JavaScript, SQL, HTML/CSS</dd>
+          <dt>Languages</dt><dd>C++17, Python, TypeScript, JavaScript, SQL, HTML/CSS</dd>
           <dt>Frameworks</dt><dd>React, FastAPI, SQLAlchemy, SDL2</dd>
-          <dt>Tools</dt><dd>Git, GitHub Actions, CMake, Emscripten, GoogleTest, pytest, Vitest, Playwright</dd>
-          <dt>AI tools</dt><dd>Claude Code as a pair programmer, with review and testing of its output</dd>
-          <dt>Spoken</dt><dd>Thai (native), English (TOEIC 875, CU-TEP 91)</dd>
+          <dt>Testing</dt><dd>GoogleTest, pytest, Vitest, Playwright, axe</dd>
+          <dt>Tools</dt><dd>Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL</dd>
+          <dt>AI tools</dt><dd>Claude Code as a pair programmer: I plan the work, review its code and test it</dd>
+          <dt>Spoken</dt><dd>Thai (native), English (TOEIC 875, CEFR B2; CU-TEP 91)</dd>
         </dl>
       </div>
       <div>
