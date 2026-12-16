@@ -158,7 +158,7 @@
           <p>A Thai-language app that runs my family's 68-room dormitory: tenants, monthly water and electricity meter readings, payments and transfers, and income and overdue reports.</p>
           <ul>
             <li>Rent is billed per tenant's check-in cycle, not the calendar month, with edge cases for short months and early move-outs; 17 Flutter tests cover billing, payments and storage.</li>
-            <li>Firebase Firestore keeps data usable offline and synced across devices. Windows first, Android supported; a Windows installer is built by GitHub Actions.</li>
+            <li>Firebase Firestore keeps data usable offline and synced across devices. Windows first, Android supported. A GitHub Actions pipeline builds an Inno Setup Windows installer, and the app shows an update notice.</li>
             <li>In real use by the family business on 2 PCs since December 2026. Still early stage.</li>
           </ul>
           <p class="note">The code is in a private repository because the app holds real tenant data. Happy to walk through it on request.</p>
