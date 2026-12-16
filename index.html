@@ -151,6 +151,21 @@
         </div>
       </article>
 
+      <article class="project no-shot">
+        <div class="body">
+          <h3>Mansion Bill <span class="muted">family dormitory billing app</span></h3>
+          <p class="stack">Flutter · Dart · Firebase Firestore</p>
+          <p>A Thai-language app that runs my family's 68-room dormitory: tenants, monthly water and electricity meter readings, payments and transfers, and income and overdue reports.</p>
+          <ul>
+            <li>Rent is billed per tenant's check-in cycle, not the calendar month, with edge cases for short months and early move-outs; 17 Flutter tests cover billing, payments and storage.</li>
+            <li>Firebase Firestore keeps data usable offline and synced across devices. Windows first, Android supported; a Windows installer is built by GitHub Actions.</li>
+            <li>In real use by the family business on 2 PCs since December 2026. Still early stage.</li>
+          </ul>
+          <p class="note">The code is in a private repository because the app holds real tenant data. Happy to walk through it on request.</p>
+          <p class="note">How it was built: Claude wrote almost all of the code; I set the requirements and billing rules, tested it on Windows, set up Firebase and GitHub, and made every decision.</p>
+        </div>
+      </article>
+
     </section>
 
     <section class="wrap facts" aria-labelledby="skills-title">
@@ -160,7 +175,7 @@
           <dt>Languages</dt><dd>C++, Python, TypeScript, JavaScript, SQL, HTML/CSS</dd>
           <dt>Frameworks</dt><dd>React, FastAPI, SQLAlchemy, SDL2</dd>
           <dt>Testing</dt><dd>GoogleTest, pytest, Vitest, Playwright, axe</dd>
-          <dt>Tools</dt><dd>Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL</dd>
+          <dt>Tools</dt><dd>Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL, Firebase</dd>
           <dt>AI tools</dt><dd>Claude Code as a pair programmer: I plan the work, review its code and test it</dd>
           <dt>Spoken</dt><dd>Thai (native), English (TOEIC 875, CEFR B2; CU-TEP 91)</dd>
         </dl>

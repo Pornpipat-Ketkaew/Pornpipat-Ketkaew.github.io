@@ -53,6 +53,7 @@ h2 {
   display: grid; grid-template-columns: 1fr 1fr; gap: 40px;
   align-items: start; margin-bottom: 64px;
 }
+.project.no-shot { grid-template-columns: 1fr; max-width: 720px; }
 .shot {
   display: block; border: 1px solid var(--line); border-radius: 8px;
   overflow: hidden; background: var(--card);
