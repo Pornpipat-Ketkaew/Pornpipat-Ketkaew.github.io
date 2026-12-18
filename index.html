@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pornpipat Ketkaew · Computer Engineering student</title>
-  <meta name="description" content="First-year Computer Engineering and Digital Technology student at Chulalongkorn University. Projects: a full-stack lost &amp; found app, a C++ CHIP-8 emulator, a Thai debt payoff planner and a Thai air-quality site.">
+  <meta name="description" content="First-year Computer Engineering and Digital Technology student at Chulalongkorn University. Projects: a full-stack lost &amp; found app, a C++ CHIP-8 emulator, a scam-defense trainer, a Thai debt payoff planner and a Thai air-quality site.">
   <meta property="og:title" content="Pornpipat Ketkaew">
-  <meta property="og:description" content="CEDT student at Chulalongkorn University, looking for a summer 2027 software engineering internship. Four projects, all live.">
+  <meta property="og:description" content="CEDT student at Chulalongkorn University, looking for a summer 2027 software engineering internship. Five projects, all live.">
   <meta property="og:type" content="profile">
   <meta property="og:image" content="https://pornpipat-ketkaew.github.io/images/lost-found.jpg">
   <meta property="og:image:width" content="960">
@@ -104,6 +104,30 @@
         </div>
       </article>
       <article class="project">
+        <a class="shot" href="https://scamsense-rust.vercel.app" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source srcset="images/scamsense.webp" type="image/webp">
+            <img src="images/scamsense.jpg" width="960" height="600" alt="" loading="lazy">
+          </picture>
+        </a>
+        <div class="body">
+          <h3>ScamSense <span class="muted" lang="th">ฝึกจับมิจฉาชีพ</span></h3>
+          <p class="stack">Next.js · TypeScript · PostgreSQL · Vitest · Playwright</p>
+          <p>A Thai/English trainer where you practise against an AI that plays a scammer (fictional banks only), then check suspicious messages you receive.</p>
+          <ul>
+            <li>Scoring is plain, tested code, not the AI. Personal data is masked before it reaches the model, and an output filter removes real links, brands and phone numbers.</li>
+            <li>A rules engine blended with an AI check. On my own 112-message test set (rules only) it catches 93% of scams with no false alarms (F1 0.96); the set is self-made, so real accuracy is lower.</li>
+            <li>Rate limits, a daily AI budget with fallbacks, a delete-my-data button, 49 unit and 4 browser tests, and CI that fails if accuracy drops.</li>
+          </ul>
+          <p class="actions">
+            <a href="https://scamsense-rust.vercel.app">Open the site</a>
+            <a href="https://github.com/Pornpipat-Ketkaew/scamsense">Code</a>
+          </p>
+          <p class="note">How it was built: with Claude Code as pair programmer; I chose the problem, scope and safety rules, and deployed it.</p>
+        </div>
+      </article>
+
+      <article class="project">
         <a class="shot" href="https://pornpipat-ketkaew.github.io/plodnee/" tabindex="-1" aria-hidden="true">
           <picture>
             <source srcset="images/plodnee.webp" type="image/webp">
@@ -173,7 +197,7 @@
         <h2 id="skills-title">Skills</h2>
         <dl>
           <dt>Languages</dt><dd>C++, Python, TypeScript, JavaScript, SQL, HTML/CSS</dd>
-          <dt>Frameworks</dt><dd>React, FastAPI, SQLAlchemy, SDL2</dd>
+          <dt>Frameworks</dt><dd>React, Next.js, FastAPI, SQLAlchemy, SDL2</dd>
           <dt>Testing</dt><dd>GoogleTest, pytest, Vitest, Playwright, axe</dd>
           <dt>Tools</dt><dd>Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL, Firebase</dd>
           <dt>AI tools</dt><dd>Claude Code as a pair programmer: I plan the work, review its code and test it</dd>
