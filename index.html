@@ -80,7 +80,13 @@
         </div>
       </article>
 
-      <article class="project no-shot">
+      <article class="project">
+        <a class="shot" href="https://getnudgebook.com">
+          <picture>
+            <source srcset="images/nudgebook.webp" type="image/webp">
+            <img src="images/nudgebook.jpg" width="960" height="540" alt="Nudgebook landing page with the headline &quot;Month-end answers from your clients, without the chasing.&quot;, an email sign-up form, and an example bank statement with two highlighted transactions and a card asking what an Amazon purchase was for." loading="lazy">
+          </picture>
+        </a>
         <div class="body">
           <h3>Nudgebook <span class="muted">client follow-ups for bookkeeping firms</span></h3>
           <p class="stack">TypeScript · Hono · Cloudflare Workers · D1 · Drizzle · React · Tailwind</p>
@@ -89,12 +95,14 @@
             <li>Multi-tenant data layer that rejects any query without a tenant filter, and a cross-tenant isolation test is required for every non-public API route (85 routes).</li>
             <li>Passwordless emailed sign-in, authenticator-app two-step sign-in, and HMAC-signed client links. Built on Hono, Zod and Drizzle with React 19, TanStack Query and an Astro public site.</li>
             <li>GitHub Actions pipeline with staged deploys, automatic rollback on failed health checks, and encrypted backups with a restore rehearsed on staging. In production since December 2026.</li>
+            <li>2,832 passing unit and API tests at 97.6% line coverage, plus browser and WCAG 2.2 AA rule checks on every main-branch build.</li>
+            <li>One validated sending path for all email, with render, link and accessibility checks on 25 sample emails, and a redesign from one of three proposed directions with an interactive product example (pricing-page layout shift 0.367 to 0.001 in local phone tests).</li>
           </ul>
           <p class="actions">
             <a href="https://getnudgebook.com">Open the site</a>
           </p>
           <p class="note">Private repository; code walkthrough on request.</p>
-          <p class="note">How it was built: Directed. AI agents (Claude) wrote the code, tests and CI under my direction; I wrote the brief, chose the niche, set a $10 spending limit and approval gates, and approved every merge and the launch.</p>
+          <p class="note">How it was built: Directed. AI agents (Claude) wrote the code, tests and CI under my direction; I wrote the brief, chose the niche, set a $10 spending limit and approval gates, chose the visual direction, and approved every merge and the launch.</p>
         </div>
       </article>
 
